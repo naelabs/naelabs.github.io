@@ -1,0 +1,476 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SIKA-Expense Tracker &ndash; See where your MoMo goes</title>
+  <meta name="description" content="SIKA-Expense Tracker reads your MTN MoMo and Telecel Cash messages and shows where your money goes. Automatic, private, and it works offline.">
+  <meta name="theme-color" content="#125b47">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="SIKA-Expense Tracker">
+  <meta property="og:description" content="See where your MoMo goes. Automatically. Private, offline, made in Ghana.">
+  <meta property="og:url" content="https://naelabs.github.io/">
+  <meta property="og:image" content="https://naelabs.github.io/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="images/sika-logo.png">
+  <link rel="apple-touch-icon" href="images/sika-logo.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/phone.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="SIKA-Expense Tracker home">
+        <img src="images/sika-logo.png" alt="" width="36" height="36">
+        <span class="brand-name">SIKA</span>
+        <span class="brand-sub">Expense Tracker</span>
+      </a>
+      <button class="menu-button" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="index.html#features">Features</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">For MTN MoMo and Telecel Cash</span>
+          <h1>See where your MoMo goes. Automatically.</h1>
+          <p class="hero-lead">SIKA reads the transaction messages you already get and turns them into a clear picture of your money: what came in, what went out, and what you paid in fees. No typing, no bank login.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#" aria-disabled="true">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3.5v17a1 1 0 0 0 1.5.86l14.2-8.5a1 1 0 0 0 0-1.72L5.5 2.64A1 1 0 0 0 4 3.5z"/></svg>
+              <span class="two-line"><small>Coming soon on</small>Google Play</span>
+            </a>
+            <a class="button button-ghost" href="#how">How it works</a>
+          </div>
+          <ul class="hero-points">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Works offline</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Data stays on your phone</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>7 days free</li>
+          </ul>
+          <p class="hero-acronym"><strong>SIKA</strong> means money in Twi. It also stands for <strong>S</strong>eamless <strong>I</strong>nsight, <strong>K</strong>ept <strong>A</strong>utomatic.</p>
+        </div>
+
+        <div class="hero-visual">
+          <!-- Interactive app preview, styled like the real app. The tabs at
+               the bottom switch screens (see js/main.js). All names and
+               amounts are made up. Without JavaScript, Home shows. -->
+          <div class="phone" data-phone aria-label="Interactive preview of the SIKA app">
+            <div class="phone-screen">
+
+              <!-- ======================= Home -->
+              <div class="ap-view is-active" data-view="home">
+                <div class="ap-head">
+                  <div>
+                    <div class="ap-greet">Good morning</div>
+                    <div class="ap-title">SIKA-Expense Tracker</div>
+                  </div>
+                  <div class="ap-more">&#8942;</div>
+                </div>
+
+                <div class="ap-row-between">
+                  <span class="ap-pill"><i class="ap-dot mtn"></i>MTN MoMo <span class="ap-caret">&#8964;</span></span>
+                  <span class="ap-pill ap-sync"><i class="ap-dot ok"></i>Synced 07:40 <span class="ap-sync-icon">&#8635;</span></span>
+                </div>
+
+                <div class="ap-balance">
+                  <div class="ap-row-between">
+                    <span class="ap-balance-label">MTN MoMo balance</span>
+                    <button type="button" class="ap-eye" data-hide-toggle aria-label="Hide amounts">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg>
+                    </button>
+                  </div>
+                  <div class="ap-balance-amount"><small>GHS</small> <span class="m">298.60</span></div>
+                  <div class="ap-balance-asof"><i class="ap-dot ok"></i>As of today 07:35</div>
+                </div>
+
+                <div class="ap-card">
+                  <div class="ap-row-between">
+                    <div>
+                      <div class="ap-card-title">Last 7 days <span class="ap-caret">&#8964;</span> <span class="ap-tag">MTN MoMo</span></div>
+                      <div class="ap-muted">Cash flow and charges</div>
+                    </div>
+                    <span class="ap-link">Summary &rsaquo;</span>
+                  </div>
+                  <div class="ap-flow">
+                    <i class="in" style="flex: 1150"></i><i class="out" style="flex: 1025"></i><i class="fee" style="flex: 60"></i>
+                  </div>
+                  <div class="ap-tiles">
+                    <div class="ap-tile in"><span><i class="ap-dot in"></i>Money in</span><strong class="m">GHS 1,150.00</strong></div>
+                    <div class="ap-tile out"><span><i class="ap-dot out"></i>Money out</span><strong class="m">GHS 1,025.00</strong></div>
+                    <div class="ap-tile fee"><span><i class="ap-dot fee"></i>Fees &amp; tax</span><strong class="m">GHS 9.20</strong></div>
+                  </div>
+                </div>
+
+                <div class="ap-row-between ap-section">
+                  <span class="ap-section-title">Recent transactions</span>
+                  <span class="ap-link">See all</span>
+                </div>
+                <div class="ap-list">
+                  <div class="ap-tx">
+                    <span class="ap-ico pay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></span>
+                    <div class="ap-tx-main"><strong>KWAME ASANTE</strong><span><i class="ap-dot mtn"></i>Today 07:35 &middot; Payment</span></div>
+                    <div class="ap-tx-amt"><strong class="m">-GHS 25.00</strong></div>
+                  </div>
+                  <div class="ap-tx">
+                    <span class="ap-ico pay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></span>
+                    <div class="ap-tx-main"><strong>CITY MART LTD</strong><span><i class="ap-dot mtn"></i>Yesterday 10:58 &middot; Payment</span></div>
+                    <div class="ap-tx-amt"><strong class="m">-GHS 640.00</strong><em class="m">Fee GHS 6.40</em></div>
+                  </div>
+                  <div class="ap-tx">
+                    <span class="ap-ico rec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M17 7L7 17M7 9v8h8"/></svg></span>
+                    <div class="ap-tx-main"><strong>BANK TRANSFER</strong><span><i class="ap-dot mtn"></i>Yesterday 10:48 &middot; Received</span></div>
+                    <div class="ap-tx-amt"><strong class="m ap-plus">+GHS 750.00</strong></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- ======================= Transactions -->
+              <div class="ap-view" data-view="transactions">
+                <div class="ap-head">
+                  <div>
+                    <div class="ap-title big">Transactions</div>
+                    <div class="ap-muted" data-tx-count>7 transactions</div>
+                  </div>
+                  <span class="ap-icons">
+                    <button type="button" class="ap-icon-btn" data-hide-toggle aria-label="Hide amounts"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg></button>
+                  </span>
+                </div>
+                <span class="ap-pill"><i class="ap-dot mtn"></i>MTN MoMo <span class="ap-caret">&#8964;</span></span>
+                <div class="ap-search">&#9906;&nbsp; Search name, number, reference&hellip;</div>
+                <div class="ap-row-start">
+                  <span class="ap-pill sm">&#128197; Last 7 days</span>
+                  <button type="button" class="ap-pill sm ap-btn" data-type-filter>All types <span class="ap-caret">&#8964;</span></button>
+                </div>
+                <div class="ap-card ap-totals">
+                  <div><span><i class="ap-dot in"></i>Money in</span><strong class="m">GHS 1,150.00</strong></div>
+                  <div><span><i class="ap-dot out"></i>Money out</span><strong class="m">GHS 1,025.00</strong></div>
+                  <div><span><i class="ap-dot fee"></i>Fees &amp; tax</span><strong class="m">GHS 9.20</strong></div>
+                </div>
+
+                <div class="ap-day">
+                  <div class="ap-day-head"><span>Today</span><span class="m">Out GHS 25.00</span></div>
+                  <div class="ap-list">
+                    <div class="ap-tx" data-dir="out">
+                      <span class="ap-ico pay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></span>
+                      <div class="ap-tx-main"><strong>KWAME ASANTE</strong><span><i class="ap-dot mtn"></i>07:35 &middot; Payment</span></div>
+                      <div class="ap-tx-amt"><strong class="m">-GHS 25.00</strong></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="ap-day">
+                  <div class="ap-day-head"><span>Yesterday</span><span class="m">In GHS 750.00 &middot; Out GHS 645.00</span></div>
+                  <div class="ap-list">
+                    <div class="ap-tx" data-dir="out">
+                      <span class="ap-ico pay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></span>
+                      <div class="ap-tx-main"><strong>CITY MART LTD</strong><span><i class="ap-dot mtn"></i>10:58 &middot; Payment</span></div>
+                      <div class="ap-tx-amt"><strong class="m">-GHS 640.00</strong><em class="m">Fee GHS 6.40</em></div>
+                    </div>
+                    <div class="ap-tx" data-dir="in">
+                      <span class="ap-ico rec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M17 7L7 17M7 9v8h8"/></svg></span>
+                      <div class="ap-tx-main"><strong>BANK TRANSFER</strong><span><i class="ap-dot mtn"></i>10:48 &middot; Received</span></div>
+                      <div class="ap-tx-amt"><strong class="m ap-plus">+GHS 750.00</strong></div>
+                    </div>
+                    <div class="ap-tx" data-dir="out">
+                      <span class="ap-ico data"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M2 9a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1" fill="currentColor"/></svg></span>
+                      <div class="ap-tx-main"><strong>DATA BUNDLE</strong><span><i class="ap-dot mtn"></i>10:28 &middot; Data bundle</span></div>
+                      <div class="ap-tx-amt"><strong class="m">-GHS 5.00</strong></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="ap-day">
+                  <div class="ap-day-head"><span>15 Dec</span><span class="m">Out GHS 350.00</span></div>
+                  <div class="ap-list">
+                    <div class="ap-tx" data-dir="out">
+                      <span class="ap-ico cash"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/></svg></span>
+                      <div class="ap-tx-main"><strong>AGENT 0244</strong><span><i class="ap-dot mtn"></i>20:10 &middot; Cash out</span></div>
+                      <div class="ap-tx-amt"><strong class="m">-GHS 350.00</strong><em class="m">Fee GHS 2.80</em></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="ap-day">
+                  <div class="ap-day-head"><span>14 Dec</span><span class="m">In GHS 400.00</span></div>
+                  <div class="ap-list">
+                    <div class="ap-tx" data-dir="in">
+                      <span class="ap-ico rec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M17 7L7 17M7 9v8h8"/></svg></span>
+                      <div class="ap-tx-main"><strong>ABENA MENSAH</strong><span><i class="ap-dot mtn"></i>16:22 &middot; Received</span></div>
+                      <div class="ap-tx-amt"><strong class="m ap-plus">+GHS 400.00</strong></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="ap-day">
+                  <div class="ap-day-head"><span>13 Dec</span><span class="m">Out GHS 5.00</span></div>
+                  <div class="ap-list">
+                    <div class="ap-tx" data-dir="out">
+                      <span class="ap-ico data"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M2 9a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1" fill="currentColor"/></svg></span>
+                      <div class="ap-tx-main"><strong>DATA BUNDLE</strong><span><i class="ap-dot mtn"></i>09:05 &middot; Data bundle</span></div>
+                      <div class="ap-tx-amt"><strong class="m">-GHS 5.00</strong></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- ======================= Summary -->
+              <div class="ap-view" data-view="summary">
+                <div class="ap-head">
+                  <div>
+                    <div class="ap-title big">Summary</div>
+                    <div class="ap-muted">Last 30 days &middot; MTN MoMo</div>
+                  </div>
+                  <span class="ap-icons">
+                    <span class="ap-icon-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg></span>
+                    <button type="button" class="ap-icon-btn" data-hide-toggle aria-label="Hide amounts"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg></button>
+                  </span>
+                </div>
+                <div class="ap-row-start">
+                  <span class="ap-pill sm"><i class="ap-dot mtn"></i>MTN MoMo</span>
+                  <span class="ap-pill sm">&#128197; Last 30 days</span>
+                </div>
+                <div class="ap-tiles three">
+                  <div class="ap-tile in"><span><i class="ap-dot in"></i>Total in</span><strong class="m">GHS 2,450.00</strong><small>5 transactions</small></div>
+                  <div class="ap-tile out"><span><i class="ap-dot out"></i>Total out</span><strong class="m">GHS 2,180.00</strong><small>11 transactions</small></div>
+                  <div class="ap-tile net"><span><i class="ap-dot grey"></i>Net</span><strong class="m ap-plus">+GHS 250.60</strong><small>In - out - fees</small></div>
+                </div>
+                <div class="ap-insight">&#9432;&nbsp; You paid <span class="m">GHS 19.40</span> in fees and taxes, 0.9% of your money out.</div>
+
+                <div class="ap-card">
+                  <div class="ap-card-title">Trend <span class="ap-pill xs">&#8599; Balance</span></div>
+                  <div class="ap-stats">
+                    <div><span>Highest</span><strong class="m">GHS 812.40</strong></div>
+                    <div><span>Lowest</span><strong class="m">GHS 12.80</strong></div>
+                    <div><span>Change</span><strong class="m ap-plus">+GHS 250.60</strong></div>
+                  </div>
+                  <svg class="ap-line" viewBox="0 0 200 70" preserveAspectRatio="none" aria-hidden="true">
+                    <path d="M0 62 L30 62 L48 60 L62 34 L84 34 L96 26 L112 6 L124 58 L140 58 L152 66 L168 66 L184 30 L200 44 L200 70 L0 70 Z" fill="#dff3ea"/>
+                    <path d="M0 62 L30 62 L48 60 L62 34 L84 34 L96 26 L112 6 L124 58 L140 58 L152 66 L168 66 L184 30 L200 44" fill="none" stroke="#16a36f" stroke-width="2" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+                  </svg>
+                  <div class="ap-row-between ap-axis"><span>18 Nov</span><span>Today</span></div>
+                </div>
+
+                <div class="ap-seg" data-seg>
+                  <button type="button" class="is-on" data-seg-btn="out">Money out</button>
+                  <button type="button" data-seg-btn="in">Money in</button>
+                </div>
+
+                <div class="ap-card" data-seg-panel="out">
+                  <div class="ap-pie" style="background: conic-gradient(#e53935 0 49.6%, #1e88e5 0 97.3%, #fb8c00 0 99.1%, #43a047 0 100%);"></div>
+                  <div class="ap-cat"><i style="background:#e53935"></i><div><strong>Payment</strong><span>5 transactions</span></div><b class="m">GHS 1,090.00</b><em>49.6%</em></div>
+                  <div class="ap-cat"><i style="background:#1e88e5"></i><div><strong>Cash out</strong><span>3 transactions</span></div><b class="m">GHS 1,050.00</b><em>47.7%</em></div>
+                  <div class="ap-cat"><i style="background:#fb8c00"></i><div><strong>Data bundle</strong><span>3 transactions</span></div><b class="m">GHS 40.00</b><em>1.8%</em></div>
+                  <div class="ap-cat"><i style="background:#43a047"></i><div><strong>Fees and taxes</strong><span>4 transactions</span></div><b class="m">GHS 19.40</b><em>0.9%</em></div>
+                </div>
+                <div class="ap-card" data-seg-panel="in" hidden>
+                  <div class="ap-pie" style="background: conic-gradient(#16a36f 0 67.3%, #1e88e5 0 100%);"></div>
+                  <div class="ap-cat"><i style="background:#16a36f"></i><div><strong>Received</strong><span>3 transactions</span></div><b class="m">GHS 1,650.00</b><em>67.3%</em></div>
+                  <div class="ap-cat"><i style="background:#1e88e5"></i><div><strong>Cash in</strong><span>2 transactions</span></div><b class="m">GHS 800.00</b><em>32.7%</em></div>
+                </div>
+              </div>
+
+              <!-- ======================= Wallets -->
+              <div class="ap-view" data-view="wallets">
+                <div class="ap-title big plain">Wallets</div>
+                <div class="ap-wallet">
+                  <div class="ap-row-between"><strong>Telecel Cash</strong><span class="ap-more">&#8942;</span></div>
+                  <div>Telecel Cash</div>
+                  <div class="ap-wallet-sim"><b>SIM active</b>Linked: Telecel (SIM 1)</div>
+                </div>
+                <div class="ap-wallet">
+                  <div class="ap-row-between"><strong>MTN MoMo</strong><span class="ap-more">&#8942;</span></div>
+                  <div>MTN MoMo</div>
+                  <div class="ap-wallet-sim"><b>SIM active</b>Linked: MTN (SIM 2)</div>
+                </div>
+                <div class="ap-fab">+&nbsp; New wallet</div>
+              </div>
+
+              <nav class="ap-nav" aria-label="App preview tabs">
+                <button type="button" class="on" data-tab="home" aria-pressed="true">
+                  <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span>Home
+                </button>
+                <button type="button" data-tab="transactions" aria-pressed="false">
+                  <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M6 2h12v20l-3-2-3 2-3-2-3 2z"/><path d="M9 7h6M9 11h6M9 15h4"/></svg></span>Transactions
+                </button>
+                <button type="button" data-tab="summary" aria-pressed="false">
+                  <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v9h9"/></svg></span>Summary
+                </button>
+                <button type="button" data-tab="wallets" aria-pressed="false">
+                  <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="15" rx="2"/><path d="M16 11h5v4h-5a2 2 0 0 1 0-4z"/></svg></span>Wallets
+                </button>
+              </nav>
+            </div>
+          </div>
+          <p class="phone-hint">Tap the tabs and buttons to explore. All names and amounts are examples.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Features</span>
+          <h2>Everything about your mobile money, in one place</h2>
+          <p>SIKA does the bookkeeping for you, straight from the messages on your phone.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></svg></div>
+            <h3>Automatic from your SMS</h3>
+            <p>Every send, payment, cash-out, airtime and bundle purchase is read from your MoMo messages and recorded for you.</p>
+          </div>
+          <div class="card">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M9 6h6M9 18h6"/></svg></div>
+            <h3>MTN MoMo and Telecel Cash</h3>
+            <p>Track both networks, and up to two SIMs, side by side or one at a time.</p>
+          </div>
+          <div class="card">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div>
+            <h3>Clear summaries</h3>
+            <p>See money in, money out, fees and E-levy for any period, and who you pay and receive from the most.</p>
+          </div>
+          <div class="card">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg></div>
+            <h3>Weekly summary</h3>
+            <p>A short note every week tells you what came in and went out. Tap it to see the full week.</p>
+          </div>
+          <div class="card">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></div>
+            <h3>PDF statements</h3>
+            <p>Make a clean statement for any period to share with a landlord, a lender, or just for your records.</p>
+          </div>
+          <div class="card">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+            <h3>Private by design</h3>
+            <p>No account, no sign-up, no servers. Your transactions never leave your phone.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="section" id="how">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">How it works</span>
+          <h2>Set up in under a minute</h2>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <h3>Install and allow access</h3>
+            <p>SIKA asks to read your SMS, so it can find your mobile money messages. It ignores everything else.</p>
+          </div>
+          <div class="step">
+            <h3>Add your wallet</h3>
+            <p>Choose your SIM and your network. SIKA finds your latest balance from your messages, so there is nothing to type.</p>
+          </div>
+          <div class="step">
+            <h3>Watch it fill in</h3>
+            <p>Every new transaction is added by itself. Open the app any time to see where your money went.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Privacy -->
+    <section class="section">
+      <div class="container">
+        <div class="band">
+          <div class="band-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div>
+          <div>
+            <h2>Your money is your business</h2>
+            <p>SIKA was built to keep your information on your phone, and nowhere else.</p>
+            <ul>
+              <li>It only reads messages from MTN MoMo and Telecel Cash.</li>
+              <li>Nothing is uploaded. There are no accounts and no servers.</li>
+              <li>Payments are handled by Google Play. SIKA never sees your card or wallet details.</li>
+            </ul>
+            <p style="margin-top: 16px;"><a href="privacy.html">Read the privacy policy &rarr;</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing teaser -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Pricing</span>
+          <h2>Try everything free for 7 days</h2>
+          <p>Then keep the free plan, or go Premium for less than the price of a sachet of water a day.</p>
+        </div>
+        <div class="price-row">
+          <div class="price-card">
+            <span class="tag">First 7 days</span>
+            <h3 style="margin-top: 12px;">Free trial</h3>
+            <div class="price">Free</div>
+            <p>Every feature, including two SIMs. No payment details needed.</p>
+          </div>
+          <div class="price-card">
+            <span class="tag">After the trial</span>
+            <h3 style="margin-top: 12px;">Free plan</h3>
+            <div class="price">GH&#8373; 0</div>
+            <p>Your balance and the last 7 days of transactions, for one SIM.</p>
+          </div>
+          <div class="price-card featured">
+            <span class="tag">Best value</span>
+            <h3 style="margin-top: 12px;">Premium</h3>
+            <div class="price">$1 <span>/ month</span></div>
+            <p>Or $10 a year. Your full history, two SIMs and PDF statements.</p>
+          </div>
+        </div>
+        <p class="center note" style="margin-top: 20px;">Prices in cedis are shown in Google Play. <a href="pricing.html">Compare plans &rarr;</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html">
+            <img src="images/sika-logo.png" alt="" width="36" height="36">
+            <span class="brand-name">SIKA</span>
+            <span class="brand-sub">Expense Tracker</span>
+          </a>
+          <p style="margin-top: 12px;">See where your MoMo goes. Automatically.<br>Made in Ghana by NaeLabs.</p>
+        </div>
+        <div>
+          <h3>App</h3>
+          <ul>
+            <li><a href="index.html#features">Features</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="support.html">Support and FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Legal</h3>
+          <ul>
+            <li><a href="privacy.html">Privacy policy</a></li>
+            <li><a href="terms.html">Terms of use</a></li>
+            <li><a href="mailto:naelabs@gmail.com">naelabs@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; <span id="year">2026</span> NaeLabs. SIKA is not affiliated with MTN or Telecel. MTN MoMo and Telecel Cash are trademarks of their owners.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
